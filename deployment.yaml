@@ -16,12 +16,12 @@ spec:
     spec:
       containers:
         - name: demo-app
-          image: govindarajn/demo-app:1        # Jenkins replaces this tag
+          image: govind2409/demo-app:28
           ports:
             - containerPort: 8080
           env:
             - name: APP_VERSION
-              value: "1"  # APP_VERSION
+              value: "28"  # APP_VERSION
           readinessProbe:
             httpGet: { path: /, port: 8080 }
             initialDelaySeconds: 10
